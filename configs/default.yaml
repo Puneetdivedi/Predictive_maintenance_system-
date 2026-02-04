@@ -1,0 +1,41 @@
+data:
+  timestamp_col: "timestamp"
+  sensor_cols:
+    - "sensor_1"
+    - "sensor_2"
+    - "sensor_3"
+  window_size: 256
+  stride: 64
+
+features:
+  time:
+    - rms
+    - kurtosis
+    - skew
+    - crest_factor
+  freq:
+    - spectral_centroid
+    - spectral_rms
+    - spectral_kurtosis
+  envelope:
+    - env_rms
+
+model:
+  type: "isolation_forest"
+  params:
+    n_estimators: 200
+    contamination: 0.02
+    random_state: 42
+
+threshold:
+  method: "quantile"
+  quantile: 0.98
+
+rules:
+  max_rms: 5.0
+  max_kurtosis: 8.0
+  max_env_rms: 3.5
+
+health:
+  ml_weight: 0.7
+  rules_weight: 0.3

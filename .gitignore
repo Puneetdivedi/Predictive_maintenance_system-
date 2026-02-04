@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+
+# Environments
+.venv/
+venv/
+.env
+
+# Data / models / outputs
+data/raw/
+data/processed/
+models/
+reports/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
