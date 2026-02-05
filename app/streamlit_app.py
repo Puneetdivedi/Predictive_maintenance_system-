@@ -13,7 +13,7 @@ from predictive_maintenance.pipeline import PredictiveMaintenancePipeline
 
 st.set_page_config(page_title="Predictive Maintenance System", layout="wide")
 
-st.title("Predictive Maintenance Dashboard ...")
+st.title("Predictive Maintenance Dashboard ")
 st.write(
     "Monitor equipment health using anomaly scores and rule-based alerts derived from time-series sensor data."
 )
