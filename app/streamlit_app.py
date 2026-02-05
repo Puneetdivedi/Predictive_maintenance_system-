@@ -11,7 +11,7 @@ from predictive_maintenance.io import load_sensor_csv
 from predictive_maintenance.pipeline import PredictiveMaintenancePipeline
 
 
-st.set_page_config(page_title="Predictive Maintenance", layout="wide")
+st.set_page_config(page_title="Predictive Maintenance System", layout="wide")
 
 st.title("Predictive Maintenance Dashboard")
 st.write(
